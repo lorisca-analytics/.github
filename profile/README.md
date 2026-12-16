@@ -15,27 +15,9 @@
 
 `TALENT SYSTEMS`
 
-### Which Employers Reliably Sponsor H-1B Business Roles
-
-SQL analysis of 3.47M H-1B filings (2020–2023). The business-role wage premium survives on medians, then flips when IT managers are excluded.
-
-**3.47M filings · 8 queries**
-
-[Repo](https://github.com/lorisca-analytics/h1b-sponsorship-sql-analysis) · [All case studies](https://lorisca-analytics.github.io)
-
-</td>
-<td width="40%" valign="top">
-<img src="https://raw.githubusercontent.com/lorisca-analytics/h1b-sponsorship-sql-analysis/main/visuals/02-wage-premium-by-year.png" alt="Wage premium by year, business vs data roles" width="100%">
-</td>
-</tr>
-<tr>
-<td width="60%" valign="top">
-
-`TALENT SYSTEMS`
-
 ### The recruitment front door
 
-Every screened candidate, from every portal, through one door. Then fixed rules decide eligibility on paper, and the interview decides selection.
+Every screened candidate, from every portal, through one door. Fixed rules decide eligibility on paper. The interview decides selection.
 
 **Hiring turnaround about -80%**
 
@@ -51,17 +33,17 @@ Every screened candidate, from every portal, through one door. Then fixed rules 
 
 `TALENT SYSTEMS`
 
-### Who leaves federal agencies first
+### Attrition was a promotion problem
 
-OPM's raw files showed the Army reporting 9 departures in September 2026, against a usual month of about 1,860. OPM flags Department of War data for that month as affected by a processing change. I check coverage and split out seasonal jobs before ranking anything, then show which agencies lose permanent staff year after year.
+I joined four sets of HR records and traced the exits to team leaders promoted for their sales numbers alone.
 
-**Army: 9 separations reported in Sep 2026, against a usual month of about 1,860**
+**I cut department turnover about 15% (2023) and 17% (2024)**
 
-[Repo](https://github.com/lorisca-analytics/federal-attrition-signals) · [Dashboard](https://lorisca-analytics.github.io/federal-attrition-signals/) · [All case studies](https://lorisca-analytics.github.io)
+[Repo](https://github.com/lorisca-analytics/sales-attrition-evidence-layer) · [Dashboard](https://lorisca-analytics.github.io/sales-attrition-evidence-layer/) · [All case studies](https://lorisca-analytics.github.io)
 
 </td>
 <td width="40%" valign="top">
-<img src="https://raw.githubusercontent.com/lorisca-analytics/federal-attrition-signals/main/docs/dashboard-light.png" alt="Dashboard showing Army separations reported each month, with the two failing months ringed, and the agency quit ranking" width="100%">
+<img src="https://raw.githubusercontent.com/lorisca-analytics/sales-attrition-evidence-layer/main/docs/dashboard-light.png" alt="Dashboard showing exits per 100 sellers by region and by how the team leader was promoted, raw and after controls" width="100%">
 </td>
 </tr>
 <tr>
@@ -71,7 +53,7 @@ OPM's raw files showed the Army reporting 9 departures in September 2026, agains
 
 ### HR analytics in R: why accidents rose at every site
 
-An HR analytics case on employee data from a 1,470-person company. The quick read said fund an engagement program at the one site where disengagement jumped. I checked it first. Holding each site's disengagement at its 2016 level, the 2017 accident rate barely moves, and almost all the extra accidents were mild. So I'd check how incidents get reported before spending on engagement. The same check on recruiting data showed channels can't be ranked until hire source is tracked.
+The quick read blamed disengagement. It explains about 3% of the rise, and 49 of the 52 extra accidents were mild.
 
 **HR analytics · 1,470 employees · R**
 
@@ -87,17 +69,35 @@ An HR analytics case on employee data from a 1,470-person company. The quick rea
 
 `TALENT SYSTEMS`
 
-### Attrition was a promotion problem
+### Who leaves federal agencies first
 
-Field sales kept losing people after I fixed hiring. I joined intake, exit interview, performance and training records and traced the exits to team leaders promoted for their sales numbers alone. This repo rebuilds that view on synthetic data.
+The Army reported 9 departures in a month that usually has about 1,860. I check the data before ranking any agency.
 
-**I cut department turnover about 15% (2023) and 17% (2024)**
+**Army: 9 separations reported in Sep 2026, against a usual month of about 1,860**
 
-[Repo](https://github.com/lorisca-analytics/sales-attrition-evidence-layer) · [Dashboard](https://lorisca-analytics.github.io/sales-attrition-evidence-layer/) · [All case studies](https://lorisca-analytics.github.io)
+[Repo](https://github.com/lorisca-analytics/federal-attrition-signals) · [Dashboard](https://lorisca-analytics.github.io/federal-attrition-signals/) · [All case studies](https://lorisca-analytics.github.io)
 
 </td>
 <td width="40%" valign="top">
-<img src="https://raw.githubusercontent.com/lorisca-analytics/sales-attrition-evidence-layer/main/docs/dashboard-light.png" alt="Dashboard showing exits per 100 sellers by region and by how the team leader was promoted, raw and after controls" width="100%">
+<img src="https://raw.githubusercontent.com/lorisca-analytics/federal-attrition-signals/main/docs/dashboard-light.png" alt="Dashboard showing Army separations reported each month, with the two failing months ringed, and the agency quit ranking" width="100%">
+</td>
+</tr>
+<tr>
+<td width="60%" valign="top">
+
+`TALENT SYSTEMS`
+
+### Which Employers Reliably Sponsor H-1B Business Roles
+
+Business roles pay more on medians. Take out IT managers and the gap flips.
+
+**3.47M filings · 8 queries**
+
+[Repo](https://github.com/lorisca-analytics/h1b-sponsorship-sql-analysis) · [All case studies](https://lorisca-analytics.github.io)
+
+</td>
+<td width="40%" valign="top">
+<img src="https://raw.githubusercontent.com/lorisca-analytics/h1b-sponsorship-sql-analysis/main/visuals/02-wage-premium-by-year.png" alt="Wage premium by year, business vs data roles" width="100%">
 </td>
 </tr>
 <tr>
@@ -107,11 +107,11 @@ Field sales kept losing people after I fixed hiring. I joined intake, exit inter
 
 ### Where Should We Spend the Next Ad Dollar?
 
-A marketing analytics lead has an ad budget and a room full of managers who read the business through sales volume. This dashboard makes the case for spending it elsewhere, and lets the room test the recommendation live.
+Tables is the #4 seller and loses $17,725. The dashboard lets the room test where the money should go instead.
 
 **9,994 order lines · 20% discount ceiling**
 
-[Repo](https://github.com/lorisca-analytics/superstore-discount-ceiling) · [Tableau Public](https://public.tableau.com/app/profile/lorisca.cessia.tuuk/viz/A1_EXTRACT_v3/Story1) · [Interactive dashboard](https://lorisca-analytics.github.io/superstore-discount-ceiling/dashboard/) · [All case studies](https://lorisca-analytics.github.io)
+[Repo](https://github.com/lorisca-analytics/superstore-discount-ceiling) · [Interactive dashboard](https://lorisca-analytics.github.io/superstore-discount-ceiling/dashboard/) · [Tableau Public](https://public.tableau.com/app/profile/lorisca.cessia.tuuk/viz/A1_EXTRACT_v3/Story1) · [All case studies](https://lorisca-analytics.github.io)
 
 </td>
 <td width="40%" valign="top">
@@ -125,11 +125,11 @@ A marketing analytics lead has an ad budget and a room full of managers who read
 
 ### Delivery Economics
 
-A white-glove delivery operation losing $1,156 on 13 orders. I rebuilt the whole case from 171 raw order lines: the cost model, the 7-day operating schedule, and the operating system that runs the day.
+Thirteen orders lost $1,156. I rebuilt the case from 171 raw order lines.
 
 **171 order lines · 7-day schedule**
 
-[Repo](https://github.com/lorisca-analytics/delivery-economics-dashboard) · [Presentation](https://lorisca-analytics.github.io/delivery-economics-dashboard/) · [Dashboard](https://lorisca-analytics.github.io/delivery-economics-dashboard/dashboard.html) · [Operations design](https://lorisca-analytics.github.io/delivery-economics-dashboard/operations.html) · [All case studies](https://lorisca-analytics.github.io)
+[Repo](https://github.com/lorisca-analytics/delivery-economics-dashboard) · [Dashboard](https://lorisca-analytics.github.io/delivery-economics-dashboard/dashboard.html) · [Presentation](https://lorisca-analytics.github.io/delivery-economics-dashboard/) · [Operations design](https://lorisca-analytics.github.io/delivery-economics-dashboard/operations.html) · [All case studies](https://lorisca-analytics.github.io)
 
 </td>
 <td width="40%" valign="top">
@@ -143,7 +143,7 @@ A white-glove delivery operation losing $1,156 on 13 orders. I rebuilt the whole
 
 ### The Bounce-Back
 
-A marketing performance audit that pulled a team out of a Q3 collapse and back to profitability by Q6.
+I audited a simulated bike company's marketing after its Q3 collapse. It was profitable by Q6.
 
 **6 quarters · −$360K to +$703K**
 
@@ -151,7 +151,7 @@ A marketing performance audit that pulled a team out of a Q3 collapse and back t
 
 </td>
 <td width="40%" valign="top">
-<img src="https://raw.githubusercontent.com/lorisca-analytics/bike-venture-turnaround/main/charts/chart1_profit_turnaround.png" alt="Operating profit by quarter" width="100%">
+<img src="https://lorisca-analytics.github.io/shots/bike-light.svg" alt="Operating profit by quarter" width="100%">
 </td>
 </tr>
 <tr>
@@ -161,7 +161,7 @@ A marketing performance audit that pulled a team out of a Q3 collapse and back t
 
 ### AI everywhere, without automating the moat
 
-The board wanted AI everywhere. The people most exposed to it were the ones who held the community together, so I designed who owns each warning and where AI may act.
+The board wanted AI everywhere. The people most exposed to it were the ones who held the community together.
 
 **11 days from warning to reorder in the case. Hours once the signal has an owner (demo on made-up data).**
 
@@ -179,7 +179,7 @@ The board wanted AI everywhere. The people most exposed to it were the ones who 
 
 ### Scoring a hardware launch before planning it
 
-A mask startup planned a five-city launch in 164 days across three companies. I scored the plan and rebuilt its critical path. The biggest risk was a deal no one governed.
+I scored a five-city launch plan and rebuilt its critical path. The biggest risk was a deal no one governed.
 
 **25 dimensions · 3.48 of 4**
 
@@ -264,7 +264,7 @@ Hiring, retention, and workforce data.
 
 `ANALYTICS & MODELS`
 
-SQL, machine learning, and BI built to support one decision, with limits stated.
+SQL, Python and BI built to support one decision, with limits stated.
 
 **2 shipped** · 6 in the pipeline
 
@@ -275,7 +275,7 @@ SQL, machine learning, and BI built to support one decision, with limits stated.
 
 `STRATEGY & OPERATIONS`
 
-Business cases, pricing, and delivery: the numbers behind the story.
+Pricing, launches and turnarounds.
 
 **4 shipped** · 6 in the pipeline
 
@@ -284,7 +284,7 @@ Business cases, pricing, and delivery: the numbers behind the story.
 
 `CONSULTING`
 
-Live-client engagements with real stakeholders and real constraints. Team-based consulting work with deliverables, distinct from solo analyses.
+Team work for live clients.
 
 **1 shipped** · 1 in the pipeline
 
@@ -331,17 +331,18 @@ Live-client engagements with real stakeholders and real constraints. Team-based 
 ## All repos
 
 <!-- REPOS:START -->
-- [bike-venture-turnaround](https://github.com/lorisca-analytics/bike-venture-turnaround) - **The Bounce-Back** - A marketing performance audit that pulled a team out of a Q3 collapse and back to profitability by Q6.
-- [delivery-economics-dashboard](https://github.com/lorisca-analytics/delivery-economics-dashboard) - **Delivery Economics** - A white-glove delivery operation losing $1,156 on 13 orders.
-- [federal-attrition-signals](https://github.com/lorisca-analytics/federal-attrition-signals) - **Who leaves federal agencies first** - OPM's raw files showed the Army reporting 9 departures in September 2026, against a usual month of about 1,860.
+- [bike-venture-turnaround](https://github.com/lorisca-analytics/bike-venture-turnaround) - **The Bounce-Back** - I audited a simulated bike company's marketing after its Q3 collapse.
+- [delivery-economics-dashboard](https://github.com/lorisca-analytics/delivery-economics-dashboard) - **Delivery Economics** - Thirteen orders lost $1,156. I rebuilt the case from 171 raw order lines.
+- [federal-attrition-signals](https://github.com/lorisca-analytics/federal-attrition-signals) - **Who leaves federal agencies first** - The Army reported 9 departures in a month that usually has about 1,860.
 - [gig-worker-referral-platform](https://github.com/lorisca-analytics/gig-worker-referral-platform) - **Gig Worker Referral Platform** - The bank already banks these people. It just can't see their income.
-- [h1b-sponsorship-sql-analysis](https://github.com/lorisca-analytics/h1b-sponsorship-sql-analysis) - **Which Employers Reliably Sponsor H-1B Business Roles** - SQL analysis of 3.47M H-1B filings (2020–2023). The business-role wage premium survives on medians, then flips when IT managers are excluded.
-- [massachusetts-h1b-analysis](https://github.com/lorisca-analytics/massachusetts-h1b-analysis) - **Massachusetts H-1B Analysis** - Reading the Massachusetts labor market through five years of public H-1B filing data: which employers sponsor repeatedly, and do business roles pay as well as analytics roles?
-- [people-analytics-r](https://github.com/lorisca-analytics/people-analytics-r) - **HR analytics in R: why accidents rose at every site** - An HR analytics case on employee data from a 1,470-person company.
+- [h1b-sponsorship-sql-analysis](https://github.com/lorisca-analytics/h1b-sponsorship-sql-analysis) - **Which Employers Reliably Sponsor H-1B Business Roles** - Business roles pay more on medians. Take out IT managers and the gap flips.
+- [hardware-launch-complexity](https://github.com/lorisca-analytics/hardware-launch-complexity) - **Scoring a hardware launch before planning it** - I scored a five-city launch plan and rebuilt its critical path.
+- [massachusetts-h1b-analysis](https://github.com/lorisca-analytics/massachusetts-h1b-analysis) - **Massachusetts H-1B Analysis** - I caught 2,583 IT managers inflating the business median, then re-ran five years of public filings without them.
+- [people-analytics-r](https://github.com/lorisca-analytics/people-analytics-r) - **HR analytics in R: why accidents rose at every site** - The quick read blamed disengagement. It explains about 3% of the rise, and 49 of the 52 extra accidents were mild.
 - [recruitment-front-door](https://github.com/lorisca-analytics/recruitment-front-door) - **The recruitment front door** - Every screened candidate, from every portal, through one door.
-- [relay-ai-transformation](https://github.com/lorisca-analytics/relay-ai-transformation) - **AI everywhere, without automating the moat** - The board wanted AI everywhere. The people most exposed to it were the ones who held the community together, so I designed who owns each warning and where AI may act.
-- [sales-attrition-evidence-layer](https://github.com/lorisca-analytics/sales-attrition-evidence-layer) - **Attrition was a promotion problem** - Field sales kept losing people after I fixed hiring. I joined intake, exit interview, performance and training records and traced the exits to team leaders promoted for their sales numbers alone.
-- [superstore-discount-ceiling](https://github.com/lorisca-analytics/superstore-discount-ceiling) - **Where Should We Spend the Next Ad Dollar?** - A marketing analytics lead has an ad budget and a room full of managers who read the business through sales volume.
+- [relay-ai-transformation](https://github.com/lorisca-analytics/relay-ai-transformation) - **AI everywhere, without automating the moat** - The board wanted AI everywhere. The people most exposed to it were the ones who held the community together.
+- [sales-attrition-evidence-layer](https://github.com/lorisca-analytics/sales-attrition-evidence-layer) - **Attrition was a promotion problem** - I joined four sets of HR records and traced the exits to team leaders promoted for their sales numbers alone.
+- [superstore-discount-ceiling](https://github.com/lorisca-analytics/superstore-discount-ceiling) - **Where Should We Spend the Next Ad Dollar?** - Tables is the #4 seller and loses $17,725. The dashboard lets the room test where the money should go instead.
 <!-- REPOS:END -->
 
 ---
