@@ -222,7 +222,7 @@ The bank already banks these people. It just can't see their income.
 
 ### Reading the Massachusetts labor market through H-1B filings
 
-I'm on an F-1 visa. Finding the right role isn't the whole job search. I need an employer who'll go the full distance: OPT → STEM OPT → H-1B. So I read 137,866 Massachusetts H-1B filings (FY2020–2024) and asked: do the business roles I'd apply to get sponsored as often, and pay as well, as the data-and-analytics roles my visa plan leans on?
+I read 137,866 Massachusetts H-1B filings (FY2020–2024) to answer one question: do business roles get sponsored as often, and pay as well, as data-and-analytics roles?
 
 **The answer:** 13,672 vs 14,035 filings. $105,000 vs $104,000 median pay, statistically the same. 0% vs 100% STEM, so the H-1B clock is tighter on the business side.
 
@@ -239,7 +239,7 @@ I'm on an F-1 visa. Finding the right role isn't the whole job search. I need an
 
 </td>
 <td width="40%" valign="top">
-<a href="https://www.youtube.com/watch?v=SEite--Lkh4"><img src="https://img.youtube.com/vi/SEite--Lkh4/maxresdefault.jpg" alt="Video walkthrough: H-1B Massachusetts FY2020-2024 analysis" width="100%"></a>
+<a href="https://github.com/lorisca-analytics/massachusetts-h1b-analysis"><img src="https://raw.githubusercontent.com/lorisca-analytics/massachusetts-h1b-analysis/main/visuals/hero.png" alt="Title card: Which Massachusetts employers will actually sponsor, year after year?" width="100%"></a>
 </td>
 </tr>
 </table>
